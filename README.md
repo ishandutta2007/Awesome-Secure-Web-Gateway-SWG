@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Secure-Web-Gateway-SWG/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Secure-Web-Gateway-SWG?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Secure-Web-Gateway-SWG/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Secure-Web-Gateway-SWG?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -56,76 +56,76 @@ The global Secure Web Gateway (SWG) market is valued at approximately **$10.7 bi
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Pi-hole (`pi-hole/pi-hole`)](https://github.com/pi-hole/pi-hole)** [![GitHub stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
+- **[Pi-hole (`pi-hole/pi-hole`)](https://github.com/pi-hole/pi-hole)** [![GitHub_Stars](https://img.shields.io/github/stars/pi-hole/pi-hole?style=social&color=white)](https://github.com/pi-hole/pi-hole/stargazers)  
   Ubiquitous open-source network-level DNS sinkhole blocking malicious domains, telemetry, and unwanted content across all client devices on a network.
 
-- **[mitmproxy (`mitmproxy/mitmproxy`)](https://github.com/mitmproxy/mitmproxy)** [![GitHub stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
+- **[mitmproxy (`mitmproxy/mitmproxy`)](https://github.com/mitmproxy/mitmproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=social&color=white)](https://github.com/mitmproxy/mitmproxy/stargazers)  
   Interactive, TLS-capable intercepting HTTP/HTTPS/HTTP3 proxy written in Python with programmable addon scripts for custom traffic inspection, header rewriting, and DLP filtering.
 
-- **[AdGuard Home (`AdguardTeam/AdGuardHome`)](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
+- **[AdGuard Home (`AdguardTeam/AdGuardHome`)](https://github.com/AdguardTeam/AdGuardHome)** [![GitHub_Stars](https://img.shields.io/github/stars/AdguardTeam/AdGuardHome?style=social&color=white)](https://github.com/AdguardTeam/AdGuardHome/stargazers)  
   Network-wide open-source DNS proxy and content blocker supporting DNS-over-HTTPS (DoH), DNS-over-TLS (DoT), DNS-over-QUIC (DoQ), Safe Browsing, and per-client filtering rules.
 
-- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   CNCF graduated cloud-native edge and service proxy widely deployed as a programmable forward/egress gateway with dynamic RBAC, TLS inspection, and external authorization hooks.
 
-- **[Neko (`m1k1o/neko`)](https://github.com/m1k1o/neko)** [![GitHub stars](https://img.shields.io/github/stars/m1k1o/neko?style=social&color=white)](https://github.com/m1k1o/neko/stargazers)  
+- **[Neko (`m1k1o/neko`)](https://github.com/m1k1o/neko)** [![GitHub_Stars](https://img.shields.io/github/stars/m1k1o/neko?style=social&color=white)](https://github.com/m1k1o/neko/stargazers)  
   Self-hosted virtual browser running inside an isolated Docker container streamed via WebRTC—ideal for isolating untrusted links and risky web browsing sessions.
 
-- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec (`crowdsecurity/crowdsec`)](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Collaborative open-source intrusion prevention engine sharing real-time malicious IP reputation feeds that plug directly into OPNsense, pfSense, Envoy, and DNS/proxy blocklists.
 
-- **[CoreDNS (`coredns/coredns`)](https://github.com/coredns/coredns)** [![GitHub stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
+- **[CoreDNS (`coredns/coredns`)](https://github.com/coredns/coredns)** [![GitHub_Stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
   CNCF graduated plugin-driven DNS server adaptable for cloud-native Kubernetes egress DNS filtering, policy enforcement, and threat-feed sinkholing.
 
-- **[dnscrypt-proxy (`DNSCrypt/dnscrypt-proxy`)](https://github.com/DNSCrypt/dnscrypt-proxy)** [![GitHub stars](https://img.shields.io/github/stars/DNSCrypt/dnscrypt-proxy?style=social&color=white)](https://github.com/DNSCrypt/dnscrypt-proxy/stargazers)  
+- **[dnscrypt-proxy (`DNSCrypt/dnscrypt-proxy`)](https://github.com/DNSCrypt/dnscrypt-proxy)** [![GitHub_Stars](https://img.shields.io/github/stars/DNSCrypt/dnscrypt-proxy?style=social&color=white)](https://github.com/DNSCrypt/dnscrypt-proxy/stargazers)  
   Flexible DNS proxy supporting encrypted DNS protocols (DNSCrypt, DoH, Anonymized DNS), local blocklists, cloaking, and query logging.
 
-- **[Technitium DNS Server (`TechnitiumSoftware/DnsServer`)](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
+- **[Technitium DNS Server (`TechnitiumSoftware/DnsServer`)](https://github.com/TechnitiumSoftware/DnsServer)** [![GitHub_Stars](https://img.shields.io/github/stars/TechnitiumSoftware/DnsServer?style=social&color=white)](https://github.com/TechnitiumSoftware/DnsServer/stargazers)  
   Full-featured open-source authoritative and recursive DNS server with built-in blocklist zones, DoH/DoT encryption, conditional forwarding, and enterprise web administration.
 
-- **[ClamAV (`Cisco-Talos/clamav`)](https://github.com/Cisco-Talos/clamav)** [![GitHub stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
+- **[ClamAV (`Cisco-Talos/clamav`)](https://github.com/Cisco-Talos/clamav)** [![GitHub_Stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
   Cisco Talos-maintained open-source antivirus engine widely integrated into open-source SWGs via ICAP/Milter to scan web downloads, archives, and documents in transit.
 
-- **[Blocky (`0xERR0R/blocky`)](https://github.com/0xERR0R/blocky)** [![GitHub stars](https://img.shields.io/github/stars/0xERR0R/blocky?style=social&color=white)](https://github.com/0xERR0R/blocky/stargazers)  
+- **[Blocky (`0xERR0R/blocky`)](https://github.com/0xERR0R/blocky)** [![GitHub_Stars](https://img.shields.io/github/stars/0xERR0R/blocky?style=social&color=white)](https://github.com/0xERR0R/blocky/stargazers)  
   Fast, lightweight open-source DNS proxy and ad/malware blocker written in Go supporting Prometheus metrics, DoH/DoT, multi-group client policies, and Redis caching.
 
-- **[HAProxy (`haproxy/haproxy`)](https://github.com/haproxy/haproxy)** [![GitHub stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
+- **[HAProxy (`haproxy/haproxy`)](https://github.com/haproxy/haproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/haproxy/haproxy?style=social&color=white)](https://github.com/haproxy/haproxy/stargazers)  
   High-performance open-source TCP/HTTP proxy capable of SNI-based domain routing, TLS termination, and egress ACLs.
 
-- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata (`OISF/suricata`)](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance open-source inline Intrusion Prevention System (IPS) and Network Security Monitoring engine inspecting web payloads and TLS SNI/JA4 fingerprints.
 
-- **[Tinyproxy (`tinyproxy/tinyproxy`)](https://github.com/tinyproxy/tinyproxy)** [![GitHub stars](https://img.shields.io/github/stars/tinyproxy/tinyproxy?style=social&color=white)](https://github.com/tinyproxy/tinyproxy/stargazers)  
+- **[Tinyproxy (`tinyproxy/tinyproxy`)](https://github.com/tinyproxy/tinyproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/tinyproxy/tinyproxy?style=social&color=white)](https://github.com/tinyproxy/tinyproxy/stargazers)  
   Lightweight, high-speed HTTP/HTTPS proxy daemon written in C ideal for embedded appliances, branch gateways, and containerized egress filtering.
 
-- **[pfSense Community Edition (`pfsense/pfsense`)](https://github.com/pfsense/pfsense)** [![GitHub stars](https://img.shields.io/github/stars/pfsense/pfsense?style=social&color=white)](https://github.com/pfsense/pfsense/stargazers)  
+- **[pfSense Community Edition (`pfsense/pfsense`)](https://github.com/pfsense/pfsense)** [![GitHub_Stars](https://img.shields.io/github/stars/pfsense/pfsense?style=social&color=white)](https://github.com/pfsense/pfsense/stargazers)  
   Widely deployed open-source firewall/router distribution supporting Squid + SquidGuard URL filtering, pfBlockerNG DNS/IP sinkholing, and ClamAV ICAP antivirus scanning.
 
-- **[3proxy (`3proxy/3proxy`)](https://github.com/3proxy/3proxy)** [![GitHub stars](https://img.shields.io/github/stars/3proxy/3proxy?style=social&color=white)](https://github.com/3proxy/3proxy/stargazers)  
+- **[3proxy (`3proxy/3proxy`)](https://github.com/3proxy/3proxy)** [![GitHub_Stars](https://img.shields.io/github/stars/3proxy/3proxy?style=social&color=white)](https://github.com/3proxy/3proxy/stargazers)  
   Tiny, cross-platform open-source proxy server supporting HTTP, HTTPS, SOCKS4/5, and access control lists for lightweight egress gateways.
 
-- **[Unbound (`NLnetLabs/unbound`)](https://github.com/NLnetLabs/unbound)** [![GitHub stars](https://img.shields.io/github/stars/NLnetLabs/unbound?style=social&color=white)](https://github.com/NLnetLabs/unbound/stargazers)  
+- **[Unbound (`NLnetLabs/unbound`)](https://github.com/NLnetLabs/unbound)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/unbound?style=social&color=white)](https://github.com/NLnetLabs/unbound/stargazers)  
   Validating, recursive, caching DNS resolver supporting DNSSEC, RPZ (Response Policy Zones) threat feeds, and DoT/DoH.
 
-- **[OPNsense (`opnsense/core`)](https://github.com/opnsense/core)** [![GitHub stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+- **[OPNsense (`opnsense/core`)](https://github.com/opnsense/core)** [![GitHub_Stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
   Enterprise-grade open-source firewall and routing platform bundling Squid forward proxy, SSL inspection, Unbound DNS blocklists, Suricata IPS, and Zenarmor NGFW plugins.
 
-- **[Squid Cache (`squid-cache/squid`)](https://github.com/squid-cache/squid)** [![GitHub stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
+- **[Squid Cache (`squid-cache/squid`)](https://github.com/squid-cache/squid)** [![GitHub_Stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
   Industry-standard open-source caching and forwarding HTTP/HTTPS web proxy supporting SSL-Bump TLS inspection, ACL URL/domain filtering, LDAP/Kerberos auth, and ICAP integration.
 
-- **[Smokescreen (`stripe/smokescreen`)](https://github.com/stripe/smokescreen)** [![GitHub stars](https://img.shields.io/github/stars/stripe/smokescreen?style=social&color=white)](https://github.com/stripe/smokescreen/stargazers)  
+- **[Smokescreen (`stripe/smokescreen`)](https://github.com/stripe/smokescreen)** [![GitHub_Stars](https://img.shields.io/github/stars/stripe/smokescreen?style=social&color=white)](https://github.com/stripe/smokescreen/stargazers)  
   Stripe's open-source, security-focused HTTP/HTTPS egress proxy preventing Server-Side Request Forgery (SSRF) and enforcing strict outbound domain/IP allowlists for workloads.
 
-- **[KasmVNC / Kasm Workspaces Open-Source Images (`kasmtech/workspaces-images`)](https://github.com/kasmtech/workspaces-images)** [![GitHub stars](https://img.shields.io/github/stars/kasmtech/workspaces-images?style=social&color=white)](https://github.com/kasmtech/workspaces-images/stargazers)  
+- **[KasmVNC / Kasm Workspaces Open-Source Images (`kasmtech/workspaces-images`)](https://github.com/kasmtech/workspaces-images)** [![GitHub_Stars](https://img.shields.io/github/stars/kasmtech/workspaces-images?style=social&color=white)](https://github.com/kasmtech/workspaces-images/stargazers)  
   Containerized Remote Browser Isolation (RBI) ecosystem streaming disposable, sandboxed Chrome/Firefox/Tor browsers over WebRTC (Menlo Security open-source equivalent).
 
-- **[e2guardian (`e2guardian/e2guardian`)](https://github.com/e2guardian/e2guardian)** [![GitHub stars](https://img.shields.io/github/stars/e2guardian/e2guardian?style=social&color=white)](https://github.com/e2guardian/e2guardian/stargazers)  
+- **[e2guardian (`e2guardian/e2guardian`)](https://github.com/e2guardian/e2guardian)** [![GitHub_Stars](https://img.shields.io/github/stars/e2guardian/e2guardian?style=social&color=white)](https://github.com/e2guardian/e2guardian/stargazers)  
   Dedicated open-source web content filter (DansGuardian successor) that sits alongside Squid to filter web pages via phrase weighting, MIME/file-extension blocking, and SSL MITM.
 
-- **[SquidClamav (`darold/squidclamav`)](https://github.com/darold/squidclamav)** [![GitHub stars](https://img.shields.io/github/stars/darold/squidclamav?style=social&color=white)](https://github.com/darold/squidclamav/stargazers)  
+- **[SquidClamav (`darold/squidclamav`)](https://github.com/darold/squidclamav)** [![GitHub_Stars](https://img.shields.io/github/stars/darold/squidclamav?style=social&color=white)](https://github.com/darold/squidclamav/stargazers)  
   Open-source ICAP antivirus bridge connecting Squid forward proxies directly to ClamAV for real-time inline malware scanning of HTTP/HTTPS file downloads.
 
-- **[c-icap (`c-icap/c-icap-server`)](https://github.com/c-icap/c-icap-server)** [![GitHub stars](https://img.shields.io/github/stars/c-icap/c-icap-server?style=social&color=white)](https://github.com/c-icap/c-icap-server/stargazers)  
+- **[c-icap (`c-icap/c-icap-server`)](https://github.com/c-icap/c-icap-server)** [![GitHub_Stars](https://img.shields.io/github/stars/c-icap/c-icap-server?style=social&color=white)](https://github.com/c-icap/c-icap-server/stargazers)  
   Open-source ICAP server implementation enabling content adaptation and antivirus scanning integration with Squid and other ICAP-capable proxies.
 
 ## 📈 Star History
